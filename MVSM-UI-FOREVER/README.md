@@ -4,9 +4,13 @@ Addon tudo em um de interface e utilidades para o WoW Forever (1.60.1, Interface
 
 **Português** | [English](README.en.md)
 
-Autor: Mauri. Versão: 1.6.2.
+Autor: Vimanael. Versão: 1.6.3.
 
 **Estado:** a API usada foi conferida no código do cliente do Forever e tudo foi testado em simulação. Ainda não foi testado dentro do jogo.
+
+## Novidades da 1.6.3
+
+- O autor do addon passa a aparecer como Vimanael.
 
 ## Novidades da 1.6.2
 
@@ -143,7 +147,7 @@ Cada módulo liga e desliga, e para sozinho quando há outro addon conhecido ati
 | `MVSM-UI_BGE` | cópia do BattleGroundEnemiesFixed, de RBGDEV (`/bge`), com os textos em português do Brasil completados | GPL (`LICENSE` e `CREDITS-MVSM.txt`) |
 | `MVSM-UI_Waypoint` | cópia do WaypointUI, de AdaptiveX | GPLv3 (`CREDITS-MVSM.txt`) |
 
-O MVSM UI Forever é de Mauri, sob a GPLv3. Bibliotecas e fontes de terceiros: `Libs/LICENCAS.txt` e `Fonts/LICENCAS.txt` na pasta do addon.
+O MVSM UI Forever é de Vimanael, sob a GPLv3. Bibliotecas e fontes de terceiros: `Libs/LICENCAS.txt` e `Fonts/LICENCAS.txt` na pasta do addon.
 
 ## Instalação
 
