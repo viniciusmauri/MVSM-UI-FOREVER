@@ -4,7 +4,7 @@ All-in-one interface and utility addon for WoW Forever (1.60.1, Interface 16001)
 
 [Português](README.md) | **English**
 
-Author: Mauri. Version: 1.6.2.
+Author: Vimanael. Version: 1.6.2.
 
 **Status:** the API it uses was checked against the Forever client code and everything was tested in a simulation. It has not been tested in-game yet.
 
@@ -143,7 +143,7 @@ Each module can be turned on and off, and stops by itself when another known add
 | `MVSM-UI_BGE` | copy of BattleGroundEnemiesFixed, by RBGDEV (`/bge`), with the Brazilian Portuguese texts completed | GPL (`LICENSE` and `CREDITS-MVSM.txt`) |
 | `MVSM-UI_Waypoint` | copy of WaypointUI, by AdaptiveX | GPLv3 (`CREDITS-MVSM.txt`) |
 
-MVSM UI Forever is by Mauri, under the GPLv3. Third-party libraries and fonts: `Libs/LICENCAS.txt` and `Fonts/LICENCAS.txt` in the addon folder.
+MVSM UI Forever is by Vimanael, under the GPLv3. Third-party libraries and fonts: `Libs/LICENCAS.txt` and `Fonts/LICENCAS.txt` in the addon folder.
 
 ## Installation
 
