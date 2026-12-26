@@ -471,6 +471,7 @@ local EN = {
 	["saia do combate e digite /reload para terminar."] = "leave combat and type /reload to finish.",
 	["Recarregar agora voltou a funcionar: o jogo bloqueava o recarregar pedido pelo addon."] = "Reload now works again: the game was blocking the reload asked by the addon.",
 	["O aviso de crítico na tela e o grito foram retirados do addon. A sequência de abates continua."] = "The on-screen critical hit callout and its shout were removed. The kill streak stays.",
+	["O autor do addon passa a aparecer como Vimanael."] = "The addon author is now shown as Vimanael.",
 	["Depois"] = "Later",
 	["Abrir o MVSM UI (/mvsm)"] = "Open MVSM UI (/mvsm)",
 	["Profissões que usam o reagente"] = "Professions using the reagent",

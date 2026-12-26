@@ -4,9 +4,13 @@ All-in-one interface and utility addon for WoW Forever (1.60.1, Interface 16001)
 
 [Português](README.md) | **English**
 
-Author: Vimanael. Version: 1.6.2.
+Author: Vimanael. Version: 1.6.3.
 
 **Status:** the API it uses was checked against the Forever client code and everything was tested in a simulation. It has not been tested in-game yet.
+
+## What's new in 1.6.3
+
+- The addon author is now shown as Vimanael.
 
 ## What's new in 1.6.2
 

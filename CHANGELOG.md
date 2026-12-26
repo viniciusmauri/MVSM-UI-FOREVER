@@ -2,6 +2,16 @@
 
 World of Warcraft: Forever. English first, português logo abaixo.
 
+## 1.6.3
+
+**What's new**
+
+- The addon author is now shown as Vimanael.
+
+**O que há de novo**
+
+- O autor do addon passa a aparecer como Vimanael.
+
 ## 1.6.2
 
 **What's new**

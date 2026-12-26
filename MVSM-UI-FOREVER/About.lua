@@ -17,6 +17,9 @@ M.IDEA = {
 }
 
 M.NEWS = {
+	{ "1.6.3", {
+		"O autor do addon passa a aparecer como Vimanael.",
+	} },
 	{ "1.6.2", {
 		"O aviso de crítico na tela e o grito foram retirados do addon. A sequência de abates continua.",
 	} },
